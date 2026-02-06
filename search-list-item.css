@@ -1,0 +1,4 @@
+.box-item.line .box-label {
+    text-decoration: line-through;
+    color: gray;
+}
